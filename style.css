@@ -1,0 +1,22 @@
+/* 常见情况 1：页头区域 header 或标题 h1 自带的底边框 */
+.slidev-layout header,
+.slidev-layout h1,
+.slidev-layout h2 {
+  border-bottom: none !important;
+  box-shadow: none !important;
+}
+
+/* 常见情况 2：部分主题用 ::after / ::before 伪元素画的线条 */
+.slidev-layout header::after,
+.slidev-layout h1::after {
+  display: none !important;
+}
+
+/* 常见情况 3：如果是 Markdown 的 --- 分割线（hr） */
+.slidev-layout hr {
+  display: none !important;
+}
+
+.slidev-layout {
+  padding-top: 4rem;
+}

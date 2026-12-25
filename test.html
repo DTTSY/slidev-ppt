@@ -1,0 +1,82 @@
+<div class="flex items-center justify-between mb-1">
+    <h1 class="!m-0 !text-2xl font-bold text-gray-800">2 工作内容</h1>
+    <div class="flex items-center gap-2 text-xs font-medium">
+        <span class="px-2.5 py-1 rounded-full bg-blue-600 text-white shadow-sm">01 入职培训</span>
+        <span class="text-gray-300">→</span>
+        <span class="px-2.5 py-1 rounded-full bg-gray-100 text-gray-400">02 一线实操</span>
+        <span class="text-gray-300">→</span>
+        <span class="px-2.5 py-1 rounded-full bg-gray-100 text-gray-400">03 研发预研</span>
+    </div>
+</div>
+
+<div class="text-xs text-gray-500 mb-5">
+    按照集团的培养计划分为三个阶段，稳步推进试用期目标：
+</div>
+
+<!-- 主体内容：左卡片 + 右图集 -->
+<div class="grid grid-cols-12 gap-6 h-[365px]">
+    <!-- 左侧：原工作卡片升级版 -->
+    <div
+        class="col-span-5 flex flex-col justify-between p-6 rounded-2xl border-t-4 border-t-blue-500 bg-gradient-to-b from-blue-50/50 to-gray-50 border border-gray-100 shadow-sm">
+        <div>
+            <div
+                class="inline-block px-2.5 py-0.5 rounded-md bg-blue-100/80 text-xs font-semibold text-blue-700 tracking-wider">
+                阶段一 · 第 1 个月
+            </div>
+            <div class="text-xl font-bold text-gray-800 mt-2.5 mb-4 leading-snug">
+                第八期“星火计划”入职培训
+            </div>
+            <ul class="text-sm text-gray-600 space-y-3.5 !pl-0 list-none">
+                <li class="flex items-start gap-2.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-2 shrink-0"></span>
+                    <span><strong class="text-gray-800">临港集训（7.1–7.15）：</strong>参加上海临港基地集中培训并顺利结业</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-2 shrink-0"></span>
+                    <span><strong class="text-gray-800">六大核心模块：</strong>学习企业文化、安全生产、核心业务、全球化技能、内控制度及综合实践</span>
+                </li>
+                <li class="flex items-start gap-2.5">
+                    <span class="w-1.5 h-1.5 rounded-full bg-blue-500 mt-2 shrink-0"></span>
+                    <span><strong class="text-gray-800">奔赴一线实战：</strong>践行“铁血之旅”精神，结业后深入温宿油田一线实习</span>
+                </li>
+            </ul>
+        </div>
+        <div class="pt-3 border-t border-gray-200/70 text-xs text-blue-600/80 font-medium">
+            关键词：文化融入 · 安全意识 · 角色启航
+        </div>
+    </div>
+
+    <!-- 直接替换右侧 col-span-7 容器 -->
+    <div class="col-span-7 grid grid-cols-12 grid-rows-2 gap-3 h-full">
+        <!-- 左侧竖图（占 5 列、跨 2 行） -->
+        <div class="col-span-5 row-span-2 relative rounded-xl overflow-hidden shadow-sm ring-1 ring-black/10 group">
+            <img src="/images/portrait.jpg"
+                class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <div
+                class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 via-black/25 to-transparent px-3 pt-8 pb-2.5">
+                <div class="text-white text-xs font-semibold">温 5–15 井场现场</div>
+                <div class="text-white/75 text-[10px]">冬防保温改造实操</div>
+            </div>
+        </div>
+
+        <!-- 右上横图（占 7 列） -->
+        <div class="col-span-7 row-span-1 relative rounded-xl overflow-hidden shadow-sm ring-1 ring-black/10 group">
+            <!-- object-[50%_20%] 优先保留画面上方 20% 区域，防止合影切头 -->
+            <img src="/images/landscape-1.jpg"
+                class="w-full h-full object-cover object-[50%_20%] transition-transform duration-500 group-hover:scale-105" />
+            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-3 pt-6 pb-2">
+                <span class="text-white text-[11px] font-medium">临港基地集训大合影</span>
+            </div>
+        </div>
+
+        <!-- 右下横图（占 7 列） -->
+        <div class="col-span-7 row-span-1 relative rounded-xl overflow-hidden shadow-sm ring-1 ring-black/10 group">
+            <img src="/images/landscape-2.jpg"
+                class="w-full h-full object-cover object-center transition-transform duration-500 group-hover:scale-105" />
+            <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-3 pt-6 pb-2">
+                <span class="text-white text-[11px] font-medium">倒油与拉水作业现场</span>
+            </div>
+        </div>
+    </div>
+
+</div>
